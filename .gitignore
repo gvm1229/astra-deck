@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Generated output
+dist/
+configs/draft.from-foundation.json
+astra-deck-projects-*.zip
+
+# Local agent/runtime state
+.omx/
+.agents/work/
+.agents/prompt-assets/
+
+# Personal presentation projects
+content/projects/
+configs/projects/
+public/assets/memes/
+
+# Local environment and logs
+.env
+.env.*
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
