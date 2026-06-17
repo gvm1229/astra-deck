@@ -1,0 +1,28 @@
+{
+  "name": "astra-deck",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AI-native cinematic HTML presentation prototype with agent directives and static generator.",
+  "scripts": {
+    "validate": "node scripts/validate-spec.mjs",
+    "validate:dist": "node scripts/validate-dist.mjs",
+    "validate:projects": "node scripts/validate-projects.mjs",
+    "build": "node scripts/generate-deck.mjs",
+    "build:projects": "node scripts/build-projects.mjs",
+    "build:all": "npm run build && npm run build:projects",
+    "generate:from-foundation": "node scripts/from-foundation.mjs",
+    "project:create": "node scripts/create-project.mjs",
+    "report": "npm run validate && npm run build && npm run validate:dist",
+    "test": "npm run validate && npm run validate:projects && npm run build && npm run build:projects && npm run validate:dist"
+  },
+  "keywords": [
+    "presentation",
+    "ai-agents",
+    "slides",
+    "html",
+    "animation",
+    "markdown"
+  ],
+  "license": "MIT"
+}

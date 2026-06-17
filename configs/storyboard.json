@@ -1,0 +1,28 @@
+{
+  "global": {
+    "transition": "camera-push",
+    "easing": "cubic-bezier(.16,1,.3,1)",
+    "fragmentDelayMs": 90,
+    "reducedMotion": "replace transforms with opacity changes"
+  },
+  "presets": [
+    "aura-rise",
+    "stagger-up",
+    "camera-push",
+    "luminous-split",
+    "pipeline-flow",
+    "constellation-form",
+    "quiet-fade"
+  ],
+  "slides": {
+    "hero": { "enter": "aura-rise", "fragments": "stagger-up", "exit": "camera-push", "durationMs": 1100 },
+    "old-way": { "enter": "luminous-split", "fragments": "stagger-up", "exit": "quiet-fade", "durationMs": 900 },
+    "marp-principle": { "enter": "camera-push", "fragments": "stagger-up", "exit": "quiet-fade", "durationMs": 950 },
+    "compiler": { "enter": "pipeline-flow", "fragments": "stagger-up", "exit": "camera-push", "durationMs": 1000 },
+    "agent-os": { "enter": "stagger-up", "fragments": "stagger-up", "exit": "quiet-fade", "durationMs": 900 },
+    "motion": { "enter": "aura-rise", "fragments": "stagger-up", "exit": "camera-push", "durationMs": 1000 },
+    "no-foundation": { "enter": "quiet-fade", "fragments": "stagger-up", "exit": "quiet-fade", "durationMs": 800 },
+    "finale": { "enter": "constellation-form", "fragments": "stagger-up", "exit": "quiet-fade", "durationMs": 1200 }
+  }
+}
+

@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "title": "Astra Deck",
+    "subtitle": "Presentations that build themselves",
+    "aspectRatio": "16:9",
+    "theme": "cinematic-dark",
+    "durationMinutes": 6,
+    "audience": "builders, founders, educators, and AI agent users"
+  },
+  "slides": [
+    {
+      "id": "hero",
+      "layout": "hero",
+      "kicker": "ASTRA DECK",
+      "headline": "Presentations that build themselves.",
+      "body": "A cinematic HTML deck pipeline designed for AI agents — from intent to narrative to motion-rich web output.",
+      "visual": { "type": "orb", "label": "intent → deck" },
+      "fragments": [
+        "No slide software required.",
+        "No template fatigue.",
+        "Just structured intent, rendered beautifully."
+      ],
+      "notes": "Open with the promise. This is not a template; it is a compiler for presentation intent."
+    },
+    {
+      "id": "old-way",
+      "layout": "contrast",
+      "kicker": "THE OLD WAY",
+      "headline": "Slides still ask humans to do machine work.",
+      "body": "Arrange boxes. Align text. Rebuild layouts. Export again. Repeat.",
+      "visual": { "type": "contrast", "left": "manual canvas", "right": "agentic compiler" },
+      "fragments": [
+        "The cost is not just time.",
+        "It is narrative drift."
+      ],
+      "notes": "Create tension around manual presentation tools."
+    },
+    {
+      "id": "marp-principle",
+      "layout": "statement",
+      "kicker": "THE PRINCIPLE",
+      "headline": "Marp showed that text can become slides.",
+      "body": "Astra Deck keeps that insight, then adds an AI-native layer: content becomes a spec, the spec becomes a storyboard, and the storyboard becomes a cinematic web scene.",
+      "visual": { "type": "splitBeam", "items": ["Markdown", "Spec", "Storyboard", "HTML"] },
+      "fragments": [
+        "Markdown is source material.",
+        "The spec is truth.",
+        "The browser is the stage."
+      ],
+      "notes": "Bridge from the Marp principle into the new prototype."
+    },
+    {
+      "id": "compiler",
+      "layout": "pipeline",
+      "kicker": "THE PIPELINE",
+      "headline": "Intent becomes a presentation system.",
+      "body": "A deterministic renderer gives AI agents a safe target: update the spec, validate the motion contract, generate the deck.",
+      "visual": {
+        "type": "pipeline",
+        "steps": ["foundation.md", "deck.spec.json", "storyboard.json", "HTML/CSS/JS", "dist/index.html"]
+      },
+      "fragments": [
+        "Narrative first.",
+        "Motion second.",
+        "HTML last."
+      ],
+      "notes": "Explain the architecture without diving into implementation details."
+    },
+    {
+      "id": "agent-os",
+      "layout": "cards",
+      "kicker": "AGENT OPERATING SYSTEM",
+      "headline": "The repo tells agents how to think.",
+      "body": "AGENTS.md and sub-directives split the work into planner, visual director, animation director, renderer, and QA reviewer responsibilities.",
+      "visual": {
+        "type": "agentCards",
+        "agents": ["Deck Planner", "Visual Director", "Animation Director", "HTML Renderer", "QA Reviewer"]
+      },
+      "fragments": [
+        "Less guessing.",
+        "More repeatable taste.",
+        "Validation built in."
+      ],
+      "notes": "Make the repo-level innovation explicit."
+    },
+    {
+      "id": "motion",
+      "layout": "cinematic",
+      "kicker": "MOTION WITH PURPOSE",
+      "headline": "Animation is part of the argument.",
+      "body": "The prototype supports staggered fragments, camera pushes, parallax depth, luminous scene transitions, progress, speaker notes, and reduced-motion fallback.",
+      "visual": { "type": "motionRings", "labels": ["reveal", "focus", "flow", "resolve"] },
+      "fragments": [
+        "Motion clarifies sequence.",
+        "Depth creates focus.",
+        "Restraint creates premium feel."
+      ],
+      "notes": "Stress animation discipline, not visual noise."
+    },
+    {
+      "id": "no-foundation",
+      "layout": "document",
+      "kicker": "FROM NOTHING BUT INTENT",
+      "headline": "No foundation file? The conversation can become the source.",
+      "body": "An AI agent can ask for the audience, goal, emotional arc, and constraints — or infer a first version and make the spec editable.",
+      "visual": { "type": "document", "lines": ["audience", "goal", "arc", "slides", "motion"] },
+      "fragments": [
+        "Prompt → plan.",
+        "Plan → spec.",
+        "Spec → scene."
+      ],
+      "notes": "Show how the system supports both Markdown-first and conversation-first workflows."
+    },
+    {
+      "id": "finale",
+      "layout": "finale",
+      "kicker": "NEXT",
+      "headline": "A presentation compiler for the AI era.",
+      "body": "This prototype is intentionally small, inspectable, and complete — ready to grow into React, Motion, GSAP, MDX, export pipelines, or live agent orchestration.",
+      "visual": { "type": "constellation", "nodes": ["AI", "Narrative", "Design", "Motion", "HTML", "QA"] },
+      "fragments": [
+        "Write the intent.",
+        "Let agents shape the show.",
+        "Open the stage."
+      ],
+      "notes": "Close with the invitation and next expansion paths."
+    }
+  ]
+}
